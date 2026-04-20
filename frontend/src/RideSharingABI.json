@@ -159,12 +159,12 @@
             "type": "uint256"
           },
           {
-            "internalType": "enum RideSharing.RideStatus",
+            "internalType": "enum RideBase.RideStatus",
             "name": "status",
             "type": "uint8"
           }
         ],
-        "internalType": "struct RideSharing.Ride[]",
+        "internalType": "struct RideBase.Ride[]",
         "name": "",
         "type": "tuple[]"
       }
@@ -223,7 +223,7 @@
         "type": "uint256"
       },
       {
-        "internalType": "enum RideSharing.RideStatus",
+        "internalType": "enum RideBase.RideStatus",
         "name": "status",
         "type": "uint8"
       }

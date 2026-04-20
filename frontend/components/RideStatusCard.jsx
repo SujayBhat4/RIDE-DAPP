@@ -31,7 +31,7 @@ function RideStatusCard({ rides, account, onCompleteRide, onCancelRide, disabled
                     </button>
                   )}
 
-                  {ride.status === 0 && isRider && (
+                  {(ride.status === 0 || ride.status === 1) && (isRider || isDriver) && (
                     <button className="btn btn-dark" onClick={() => onCancelRide(ride.rideId)} disabled={disabled}>
                       Cancel Ride
                     </button>
